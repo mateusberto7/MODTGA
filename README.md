@@ -76,5 +76,5 @@ Aguarde a importação terminar.
 | `A` | Favoritar item (JEI) |
 | `L` | Abrir conquistas e progresso de dimensões |
 | `M` | Abrir mapa (Xaero's) |
-| `B` | Criar Waypoint |
+| `Y` | Criar Waypoint |
 | `ESC → Opções → Gráficos → Pacotes de Shaders` | Ativar ou trocar shaders |
