@@ -1,51 +1,80 @@
-Better MC [FORGE] BMC4 — Edição PT-BR 
+# Better MC 4 — Instalação e Configuração
 
-Como instalar no SKLauncher
+**Pré-requisito:** SKLauncher instalado.
 
-1 - Vá na aba Releases (na barra lateral direita deste repositório) e baixe BMC4-PTBR.zip.
+---
 
-No SKLauncher, vá em Biblioteca: 
+## Parte 1 — Instalar o Modpack
 
-<img width="191" height="389" alt="image" src="https://github.com/user-attachments/assets/80c44262-9d91-48c5-aebe-52acf6674806" />
+### Passo 1 — Baixar o arquivo
+**[Clique aqui para baixar o BMC4-PTBR.zip](https://github.com/mateusberto7/MODTGA/releases/download/v1.2/BMC4-PTBR.zip)**
 
-E depois importe o modpack:
+### Passo 2 — Abrir a Biblioteca
+Abra o **SKLauncher** e clique em **Biblioteca**.
 
-<img width="240" height="178" alt="image" src="https://github.com/user-attachments/assets/78132ffe-cdc0-4f7e-95a3-7823891d3b87" />
+<img width="191" height="389" alt="Biblioteca no SKLauncher" src="https://github.com/user-attachments/assets/80c44262-9d91-48c5-aebe-52acf6674806" />
 
-Dicas para Melhorar o Desempenho
+### Passo 3 — Importar o Modpack
+Clique em **Importar modpack** e selecione o arquivo **`BMC4-PTBR.zip`** que você baixou.
 
-1. Abra -> Configurações da Instância
-<img width="1244" height="202" alt="image" src="https://github.com/user-attachments/assets/fc8caa12-1bcc-4d6e-9be9-d9b7deb4cc98" />
+<img width="240" height="178" alt="Importar Modpack no SKLauncher" src="https://github.com/user-attachments/assets/78132ffe-cdc0-4f7e-95a3-7823891d3b87" />
 
+### Passo 4 — Concluir
+Aguarde a importação terminar.
 
-2. Java e Memória
-<img width="871" height="514" alt="image" src="https://github.com/user-attachments/assets/a9303b57-3be7-4c32-82ac-bc33905c03f2" />
+---
 
-Memória Máxima: 6144 MB (6 GB) — ou no máximo 8192 MB (8 GB).
+## Parte 2 — Configurar Antes de Jogar
 
-3. Evitar reload duplicado da tradução
-No menu do jogo, vá em Multijogador.
-Selecione o servidor e clique em Editar.
-Mude Pacotes de Recursos do Servidor para Desativado.
+### Passo 5 — Configurar Memória RAM
+1. Clique em **Configurações da Instância**.
 
-4. Exclusão no Windows Defender (reduz muito o tempo de abertura)
-O BMC4 tem ~380 mods .jar, e o Windows Defender escaneia cada um em tempo real ao abrir o jogo.
-Abra Segurança do Windows → Proteção contra vírus e ameaças → Gerenciar configurações.
-Role até Exclusões → Adicionar ou remover exclusões.
-Clique em Adicionar uma exclusão → Pasta e selecione:
-text
-C:\Users\SEU_USUARIO\AppData\Roaming\.sklauncher
+<img width="1244" height="202" alt="Configurações da Instância" src="https://github.com/user-attachments/assets/fc8caa12-1bcc-4d6e-9be9-d9b7deb4cc98" />
 
+2. Abra a aba **Java e Memória**.
 
-5. Comandos Úteis no Servidor (Dragões)
-/dragao (ou /chamardragao)	Chama o seu dragão domado direto até você (inclusive de chunks descarregados ou outra dimensão).
-/dragao lista	Mostra seus dragões domados, dimensão, coordenadas e status.
-/dragao buscar	Procura dragões domados perdidos nos arquivos do mundo.
-/dragao <numero>	Chama um dragão específico da lista (ex.: /dragao 2).
+<img width="871" height="514" alt="Java e Memória" src="https://github.com/user-attachments/assets/a9303b57-3be7-4c32-82ac-bc33905c03f2" />
 
+3. Em **Memória Máxima**, defina **`6144 MB`** (ou **`8192 MB`**).
+4. Clique em **Guardar alterações**.
 
-6. Atalhos Úteis no Jogo
-R / U / A (JEI): ver receita / usos / favoritar item.
-L: ver conquistas e progresso de dimensões.
-M / B: abrir mapa (Xaero's) / criar Waypoint.
-Shaders: ESC → Opções → Gráficos → Pacotes de Shaders (configure uma tecla em Controles → Iris/Oculus se quiser ligar/desligar com atalho).
+### Passo 6 — Adicionar Exclusão no Windows Defender
+1. Abra **Segurança do Windows** → **Proteção contra vírus e ameaças** → **Gerenciar configurações**.
+2. Role até **Exclusões** → **Adicionar ou remover exclusões**.
+3. Clique em **Adicionar uma exclusão** → **Pasta**.
+4. Cole o caminho abaixo na barra de endereço e clique em **Selecionar pasta**:
+
+```text
+%APPDATA%\.sklauncher
+```
+
+### Passo 7 — Configurar o Servidor no Jogo
+1. Abra o jogo e clique em **Multijogador**.
+2. Selecione o servidor e clique em **Editar**.
+3. Altere **Pacotes de Recursos do Servidor** para **`Desativado`**.
+4. Clique em **Concluído**.
+
+---
+
+## Referência Rápida
+
+### Comandos de Dragões
+
+| Comando | Ação |
+| :--- | :--- |
+| `/dragao` *(ou `/chamardragao`)* | Chama seu dragão domado até você |
+| `/dragao lista` | Lista seus dragões, dimensão, coordenadas e status |
+| `/dragao buscar` | Procura dragões perdidos nos arquivos do mundo |
+| `/dragao <numero>` | Chama um dragão específico da lista (ex.: `/dragao 2`) |
+
+### Atalhos no Jogo
+
+| Tecla / Caminho | Ação |
+| :--- | :--- |
+| `R` | Ver receita do item (JEI) |
+| `U` | Ver usos do item (JEI) |
+| `A` | Favoritar item (JEI) |
+| `L` | Abrir conquistas e progresso de dimensões |
+| `M` | Abrir mapa (Xaero's) |
+| `B` | Criar Waypoint |
+| `ESC → Opções → Gráficos → Pacotes de Shaders` | Ativar ou trocar shaders |
